@@ -1,0 +1,9 @@
+# WSL / Linux uyumluluğu için script dosyaları her zaman LF satır sonu ile saklanır
+*.sh text eol=lf
+*.py text eol=lf
+
+# İkili (binary) dosyalar
+*.pdf binary
+*.png binary
+*.jpg binary
+*.docx binary

@@ -1,0 +1,34 @@
+# Disk imajları ve VM dosyaları (sadece .sha256 hash dosyaları commit'lenir, imajlar Drive'da durur)
+*.img
+*.raw
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.qcow2
+
+# Büyük ağ kayıtları (gerekirse küçük ve filtrelenmiş kayıtlar `git add -f` ile eklenir)
+*.pcap
+*.pcapng
+
+# OWASP ZAP oturum dosyaları
+*.session
+*.session.*
+
+# GİZLİ: Cevap kâğıdı sadece hocaya gider, repoya ASLA girmez
+answer_sheet*.txt
+
+# Ghidra proje klasörleri ve proje dosyaları
+*.rep/
+*.gpr
+
+# Sistem ve geçici dosyalar
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+__pycache__/
+*.pyc
+.vscode/
+.idea/

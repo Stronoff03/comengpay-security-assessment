@@ -1,0 +1,33 @@
+INVESTIGATING A DISK IMAGE (Part D). Work on a COPY of the image. Never change the original.
+
+1. Verify the hash you were given
+   sha256sum -c staff.img.sha256
+
+2. Attach and mount read-only (Linux analysis VM)
+   sudo losetup -r -fP --show staff.img          # prints e.g. /dev/loop0
+   sudo mkdir -p /mnt/evidence
+   sudo mount -o ro,noload /dev/loop0p1 /mnt/evidence
+   # if loop0p1 does not exist, run: lsblk /dev/loop0   and mount the right partition
+
+3. Timeline of files (modification time, owner, path)
+   sudo find /mnt/evidence -xdev -type f -printf '%T+ %u %p\n' 2>/dev/null | sort | tail -200
+
+4. Users, logins and scheduled tasks
+   sudo grep -i analyst1 /mnt/evidence/var/log/auth.log
+   sudo cat /mnt/evidence/var/spool/cron/crontabs/analyst1
+   sudo ls -la /mnt/evidence/tmp /mnt/evidence/home/analyst1 /mnt/evidence/home/analyst1/Pictures
+
+5. Deleted entries (Sleuth Kit)
+   sudo fls -r -d /dev/loop0p1 | head
+
+6. Look inside the pictures
+   file /mnt/evidence/home/analyst1/Pictures/*
+   python3 stego.py extract /mnt/evidence/home/analyst1/Pictures/holiday.png
+   python3 stego.py plane /mnt/evidence/home/analyst1/Pictures/holiday.png plane.png
+
+7. Finish
+   sudo umount /mnt/evidence ; sudo losetup -d /dev/loop0
+
+Autopsy (sleuthkit.org) shows the same in a graphical form: add the image as a data source, then use
+Timeline, Deleted Files and Keyword Search.
+Write down: who held the image, when, what you ran, and what you can and cannot prove.
