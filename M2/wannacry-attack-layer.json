@@ -227,11 +227,11 @@
   ],
   "legendItems": [
     {
-      "label": "Prep/Evasion",
+      "label": "Recon",
       "color": "#3498db"
     },
     {
-      "label": "Spread / C2",
+      "label": "Spread",
       "color": "#f39c12"
     },
     {
