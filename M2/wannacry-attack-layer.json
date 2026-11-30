@@ -6,7 +6,7 @@
     "layer": "4.5"
   },
   "domain": "enterprise-attack",
-  "description": "MITRE ATT&CK Enterprise mapping for WannaCry ransomware/cryptoworm (S0366), attributed to Lazarus Group (G0032). Prepared for COMP 4441 Term Project (ComEngPay Ltd., Milestone 2) using 10 source-backed techniques.",
+  "description": "MITRE ATT&CK Enterprise mapping for WannaCry (S0366), attributed to Lazarus Group (G0032). 10 source-backed techniques (COMP 4441 — ComEngPay Ltd., M2).",
   "filters": {
     "platforms": [
       "Windows"
@@ -27,7 +27,6 @@
     {
       "techniqueID": "T1543.003",
       "tactic": "persistence",
-      "score": 2,
       "color": "#f39c12",
       "comment": "Installs a Windows service named 'mssecsvc2.0' ('Microsoft Security Center (2.0) Service') to persist and drive SMB worm propagation. Sources: MITRE ATT&CK S0366; CISA TA17-132A.",
       "enabled": true,
@@ -48,7 +47,6 @@
     {
       "techniqueID": "T1222.001",
       "tactic": "defense-evasion",
-      "score": 1,
       "color": "#3498db",
       "comment": "Executes 'icacls . /grant Everyone:F /T /C /Q' to grant full access permissions on working directories so payload components can execute and modify files unobstructed. Sources: MITRE ATT&CK S0366; Microsoft MSRC.",
       "enabled": true,
@@ -69,7 +67,6 @@
     {
       "techniqueID": "T1564.001",
       "tactic": "defense-evasion",
-      "score": 1,
       "color": "#3498db",
       "comment": "Runs 'attrib +h .' to mark its working directory and dropped payload artifacts as hidden to hinder casual inspection. Sources: MITRE ATT&CK S0366; CISA TA17-132A.",
       "enabled": true,
@@ -90,7 +87,6 @@
     {
       "techniqueID": "T1083",
       "tactic": "discovery",
-      "score": 1,
       "color": "#3498db",
       "comment": "Enumerates local drives, directories, and network shares to locate user files matching 176+ targeted extensions (documents, databases, archives, source code, keys). Sources: MITRE ATT&CK S0366; CISA TA17-132A.",
       "enabled": true,
@@ -111,7 +107,6 @@
     {
       "techniqueID": "T1018",
       "tactic": "discovery",
-      "score": 1,
       "color": "#3498db",
       "comment": "Actively scans internal LAN subnets and randomly generated external IPv4 addresses on TCP port 445 to discover reachable SMBv1 hosts for worm propagation. Sources: MITRE ATT&CK S0366; CISA TA17-132A.",
       "enabled": true,
@@ -132,7 +127,6 @@
     {
       "techniqueID": "T1210",
       "tactic": "lateral-movement",
-      "score": 2,
       "color": "#f39c12",
       "comment": "Exploits Windows SMBv1 remote code execution vulnerability MS17-010 (CVE-2017-0144 / EternalBlue) and DoublePulsar implant to self-propagate without user interaction. Sources: MITRE ATT&CK S0366; Microsoft MS17-010; CISA TA17-132A.",
       "enabled": true,
@@ -153,7 +147,6 @@
     {
       "techniqueID": "T1090.003",
       "tactic": "command-and-control",
-      "score": 2,
       "color": "#f39c12",
       "comment": "Bundles a Tor client to route command-and-control and payment-verification traffic anonymously to hardcoded .onion hidden services. Sources: MITRE ATT&CK S0366; CISA TA17-132A.",
       "enabled": true,
@@ -174,7 +167,6 @@
     {
       "techniqueID": "T1486",
       "tactic": "impact",
-      "score": 3,
       "color": "#e74c3c",
       "comment": "Encrypts discovered files using unique AES-128-CBC keys wrapped with an embedded RSA-2048 public key, appends '.WNCRY', and demands Bitcoin ransom ($300-$600). Sources: MITRE ATT&CK S0366; Microsoft MSRC; CISA TA17-132A.",
       "enabled": true,
@@ -195,7 +187,6 @@
     {
       "techniqueID": "T1489",
       "tactic": "impact",
-      "score": 3,
       "color": "#e74c3c",
       "comment": "Terminates Microsoft SQL Server, MySQL, and Microsoft Exchange processes/services (e.g., via taskkill) to release file locks on databases and mailboxes prior to encryption. Sources: MITRE ATT&CK S0366; Microsoft MSRC.",
       "enabled": true,
@@ -216,7 +207,6 @@
     {
       "techniqueID": "T1490",
       "tactic": "impact",
-      "score": 3,
       "color": "#e74c3c",
       "comment": "Deletes Volume Shadow Copies and backup catalogs and disables Windows recovery via 'vssadmin delete shadows /all /quiet', 'wmic shadowcopy delete', 'wbadmin delete catalog -quiet', and 'bcdedit /set {default} recoveryenabled no'. Sources: MITRE ATT&CK S0366; CISA TA17-132A.",
       "enabled": true,
@@ -235,26 +225,17 @@
       "showSubtechniques": false
     }
   ],
-  "gradient": {
-    "colors": [
-      "#3498db",
-      "#f39c12",
-      "#e74c3c"
-    ],
-    "minValue": 1,
-    "maxValue": 3
-  },
   "legendItems": [
     {
-      "label": "Discovery & Defense Evasion (Score 1)",
+      "label": "Prep/Evasion",
       "color": "#3498db"
     },
     {
-      "label": "Persistence, Lateral Movement & C2 (Score 2)",
+      "label": "Spread / C2",
       "color": "#f39c12"
     },
     {
-      "label": "Direct Ransomware Impact (Score 3)",
+      "label": "Impact",
       "color": "#e74c3c"
     }
   ],
