@@ -39,7 +39,9 @@ Table 5.1 maps **10 source-backed WannaCry (S0366) techniques** across six Enter
 | Impact | **T1489** — Service Stop | Terminated database and email services (Microsoft SQL Server, MySQL, Microsoft Exchange) via `taskkill` to release file locks prior to encrypting data stores. | [1], [5] |
 | Impact | **T1490** — Inhibit System Recovery | Deleted Volume Shadow Copies and backup catalogs and disabled Windows boot recovery using `vssadmin`, `wmic`, `wbadmin`, and `bcdedit` commands. | [1], [3] |
 
-> *Figure 5.1 (to be inserted from `M2/wannacry-attack-layer.json`): MITRE ATT&CK Navigator matrix highlighting the 10 mapped WannaCry techniques colour-coded by operational phase (Discovery/Defense Evasion, Persistence/Lateral Movement/C2, and Direct Impact).*
+![Figure 5.1 — MITRE ATT&CK Navigator Matrix for WannaCry (S0366)](wannacry-attack-navigator.png)
+
+*Figure 5.1 — MITRE ATT&CK Enterprise v16 Navigator matrix generated from `M2/wannacry-attack-layer.json`, highlighting the 10 mapped WannaCry (S0366) techniques: **Recon** (blue: Discovery & Defense Evasion), **Spread** (orange: Persistence, Lateral Movement & C2), and **Impact** (red: Direct Ransomware Impact).*
 
 ---
 
