@@ -1,93 +1,93 @@
-# ComEngPay Ltd. — Güvenlik Değerlendirme Projesi (COMP4441)
+# ComEngPay Ltd. — Security Assessment Project (COMP4441)
 
-Bu repo, hayali **ComEngPay Ltd.** şirketi için 5 kişilik ekibimiz tarafından hazırlanan kapsamlı güvenlik değerlendirme raporunun çalışma alanıdır. Proje web/ağ güvenliği (M1), zararlı yazılım ve MITRE ATT&CK analizi (M2), tersine mühendislik/steganografi/OSINT (M3), adli bilişim incelemesi (M4) ve hukuk/yönetişim değerlendirmesi (M5) olmak üzere 5 milestone'dan oluşur.
+This repository is the workspace for the comprehensive security assessment report prepared by our 5-person team for the fictional company **ComEngPay Ltd.** The project consists of 5 milestones: web/network security (M1), malware and MITRE ATT&CK analysis (M2), reverse engineering/steganography/OSINT (M3), digital forensics investigation (M4), and legal/governance assessment (M5).
 
-- **Resmî Son Teslim:** 18 Aralık 2026, 23:59
-- **Ekip İç Teslim (Yükleme) Tarihi:** 17 Aralık 2026
-
----
-
-## Ekip ve Roller
-
-| Harf | İsim | Rol | Branch |
-|------|------|-----|--------|
-| A | Poyraz Erdoğan | Web pentest (M1) + Ek bölüm/ZIP | `m1-web` |
-| B | Tuna Özsinan | Nmap/Wireshark (M1) + Adli bilişim (M4) | `m1-web`, `m4-forensics` |
-| C | İbrahim Atasoy | Malware/ATT&CK (M2) + Sunum | `m2-malware` |
-| D | Can Çolak | Ghidra + Stego + OSINT (M3), M4 destek | `m3-re-stego`, `m4-forensics` |
-| E | Bora Ersoy | Hukuk/Yönetim (M5) + Editör + Koordinatör | `m5-governance` |
+- **Official Deadline:** December 18, 2026, 23:59
+- **Internal Team Submission (Upload) Date:** December 17, 2026
 
 ---
 
-## Klasör Yapısı ve Sahiplik
+## Team and Roles
 
-| Klasör | Sahibi | İçerik |
-|--------|--------|--------|
-| `docs/` | Bora Ersoy | Ödev PDF'i, yol haritası PDF'i, rapor şablonu, `ai-usage.md` |
-| `starter/` | Ortak (salt okunur) | Hocanın verdiği başlangıç dosyaları (değiştirilmeden saklanır) |
-| `M1/web/` | Poyraz Erdoğan | ZAP raporları, manuel test ekran görüntüleri, bulgu notları |
-| `M1/network/` | Tuna Özsinan | Nmap çıktıları, Wireshark ekran görüntüleri / küçük filtrelenmiş kayıtlar |
-| `M2/` | İbrahim Atasoy | WannaCry özeti, ATT&CK Navigator layer JSON'u, kaynak listesi |
-| `M3/re/` | Can Çolak | Ghidra ekran görüntüleri, analiz notları |
-| `M3/stego/` | Can Çolak | Stego görseller, `zsteg` çıktısı, LSB plane görseli |
-| `M3/osint/` | Can Çolak | OSINT profili (her bilgi için kaynak + güven seviyesi) |
-| `M4/our-pack/` | Tuna Özsinan | Kendi incident pack'imizin `.sha256` hash'i ve delil zinciri formu (**imajın kendisi değil**) |
-| `M4/investigation/` | Tuna Özsinan + Can Çolak | Partner takımın imajının incelemesi, zaman çizelgesi |
+| Letter | Name | Role | Branch |
+|--------|------|------|--------|
+| A | Poyraz Erdoğan | Web pentest (M1) + Appendix/ZIP | `m1-web` |
+| B | Tuna Özsinan | Nmap/Wireshark (M1) + Digital forensics (M4) | `m1-web`, `m4-forensics` |
+| C | İbrahim Atasoy | Malware/ATT&CK (M2) + Presentation | `m2-malware` |
+| D | Can Çolak | Ghidra + Stego + OSINT (M3), M4 support | `m3-re-stego`, `m4-forensics` |
+| E | Bora Ersoy | Legal/Governance (M5) + Editor + Coordinator | `m5-governance` |
+
+---
+
+## Directory Structure and Ownership
+
+| Directory | Owner | Contents |
+|-----------|-------|----------|
+| `docs/` | Bora Ersoy | Assignment PDF, roadmap PDF, report template, `ai-usage.md` |
+| `starter/` | Shared (read-only) | Instructor-provided starter files (kept unmodified) |
+| `M1/web/` | Poyraz Erdoğan | ZAP reports, manual testing screenshots, finding notes |
+| `M1/network/` | Tuna Özsinan | Nmap outputs, Wireshark screenshots / small filtered captures |
+| `M2/` | İbrahim Atasoy | WannaCry summary, ATT&CK Navigator layer JSON, reference list |
+| `M3/re/` | Can Çolak | Ghidra screenshots, analysis notes |
+| `M3/stego/` | Can Çolak | Stego images, `zsteg` output, LSB plane image |
+| `M3/osint/` | Can Çolak | OSINT profile (source + confidence level for each finding) |
+| `M4/our-pack/` | Tuna Özsinan | Our incident pack's `.sha256` hash and chain of custody form (**not the image itself**) |
+| `M4/investigation/` | Tuna Özsinan + Can Çolak | Investigation of the partner team's image, timeline |
 | `M5/` | Bora Ersoy | NIST CSF 2.0, GDPR/KVKK, responsible disclosure |
-| `rapor/` | Bora Ersoy | Birleştirilmiş final rapor ve şekiller |
-| `logs/` | Tüm ekip (kişi başı) | Her üyenin kendi katkı günlüğü |
+| `rapor/` | Bora Ersoy | Consolidated final report and figures |
+| `logs/` | Entire team (per member) | Each member's individual contribution log |
 
 ---
 
-## Branch Kuralları
+## Branch Rules
 
-1. Her branch `main`'den açılır. Başka bir branch'ten açılmaz.
-2. Herkes sadece kendi klasörüne yazar. `README.md`, `.gitignore`, `rapor/` ve `docs/` yalnızca Bora tarafından `main`'de değiştirilir.
-3. İş **Pull Request** ile `main`'e birleşir. Kontrol noktaları **6 Aralık** ve **13 Aralık**, final birleştirme **16 Aralık**'tır.
-4. `git add .` yerine `git add M2/` gibi sadece kendi klasörünü ekle.
-5. Commit mesajı milestone ile başlar: `"M2: WannaCry yayılma özeti eklendi"`.
-6. Aynı branch'te iki kişi varsa (`m1-web` veya `m4-forensics`) çalışmaya başlamadan önce mutlaka `git pull` yap.
+1. Every branch is created from `main` — never from another branch.
+2. Everyone writes only to their own directory. `README.md`, `.gitignore`, `rapor/`, and `docs/` are modified on `main` only by Bora.
+3. Work is merged into `main` via **Pull Request**. Checkpoints are **December 6** and **December 13**, and the final merge is **December 16**.
+4. Instead of `git add .`, stage only your own directory, such as `git add M2/`.
+5. Commit messages must start with the milestone prefix: `"M2: add WannaCry propagation summary"`.
+6. If two people share a branch (`m1-web` or `m4-forensics`), always run `git pull` before starting work.
 
 ---
 
-## Günlük Kullanım Komutları
+## Daily Git Commands
 
-Kendi çalışma branch'ine geçmek için:
+Switch to your working branch:
 ```bash
 git checkout m2-malware
 ```
 
-Çalışmaya başlamadan önce remote'taki güncel değişiklikleri çekmek için (özellikle ortak branch'lerde):
+Pull the latest remote changes before starting work (especially on shared branches):
 ```bash
 git pull origin m2-malware
 ```
 
-Yalnızca kendi sorumlu olduğun klasörü (ve kendi katkı günlüğünü) stage'e almak için:
+Stage only your own directory (and your own contribution log):
 ```bash
 git add M2/ logs/ibrahim-atasoy.md
 ```
 
-Milestone önekiyle açıklayıcı bir commit oluşturmak için:
+Create a descriptive commit with the milestone prefix:
 ```bash
-git commit -m "M2: WannaCry yayılma özeti eklendi"
+git commit -m "M2: add WannaCry propagation summary"
 ```
 
-Değişiklikleri GitHub'daki kendi branch'ine göndermek için:
+Push your changes to your branch on GitHub:
 ```bash
 git push origin m2-malware
 ```
 
 ---
 
-## Yasaklar
+## Prohibited Items
 
-- **100 MB üstü dosya yok:** Disk imajları (`.img`, `.raw`, `.vdi` vb.) ve büyük `.pcap`/`.pcapng` kayıtları repoya eklenmez; Google Drive kullanılır.
-- **`answer_sheet` yok:** `answer_sheet*.txt` dosyası yalnızca hocaya gönderilir, repoya **ASLA** girmez.
-- **Gerçek kişisel veri yok:** OSINT, rapor veya ekran görüntülerinde gerçek kişilere ait kişisel veri (PII) bulunmaz.
-- **Gerçek malware yok:** Canlı/gerçek zararlı yazılım örnekleri veya çalıştırılabilir zararlı ikili dosyalar repoya **ASLA** yüklenmez.
+- **No files over 100 MB:** Disk images (`.img`, `.raw`, `.vdi`, etc.) and large `.pcap`/`.pcapng` captures must not be added to the repository; use Google Drive instead.
+- **No `answer_sheet`:** `answer_sheet*.txt` is sent only to the instructor and must **NEVER** be committed to the repository.
+- **No real personal data:** OSINT, reports, or screenshots must not contain personally identifiable information (PII) of real individuals.
+- **No live malware:** Live/real malware samples or executable malicious binaries must **NEVER** be uploaded to the repository.
 
 ---
 
-## M3 Uyarısı (`hp_check.c`)
+## M3 Notice (`hp_check.c`)
 
-Bora'nın secret'ı değiştirilmiş `hp_check.c` dosyası, **Can tersine mühendisliği bitirene kadar repoya GİRMEZ**. Önce yalnızca derlenmiş binary paylaşılır; kaynak kod analiz tamamlandıktan sonra eklenir. `starter/` altındaki orijinal `hp_check.c` (`"CHANGE-ME"` içeren) zaten serbesttir.
+Bora's modified `hp_check.c` with the updated secret **must NOT enter the repository until Can finishes reverse engineering**. Only the compiled binary is shared first; the source code is added after the analysis is complete. The original `hp_check.c` under `starter/` (containing `"CHANGE-ME"`) is already permitted.
