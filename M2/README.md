@@ -3,15 +3,16 @@
 **Sorumlu:** İbrahim Atasoy  
 **Branch:** `m2-malware`
 
-## Bu Klasöre Ne Konur?
-- WannaCry teknik inceleme ve yayılma özeti
-- MITRE ATT&CK Navigator katman dosyası (`.json`) ve dışa aktarılan görsel
-- Güvenilir kaynak listesi ve referanslar (gerçek zararlı yazılım örneği **kesinlikle** eklenmez)
+## Bu Klasördeki Dosyalar
+- `m2-wannacry-report.md` — Final raporun 5. bölümü (WannaCry yayılma/davranış özeti, 10 teknikli ATT&CK tablosu, Lazarus Group G0032 atfı ve güven seviyeleri, CVE-2017-0144 / CWE kök neden analizi, "Bu saldırıyı ne durdururdu?" kontrol tablosu)
+- `wannacry-attack-layer.json` — MITRE ATT&CK Navigator (Layer Format v4.5, Enterprise ATT&CK) katman dosyası (10 kaynaklı teknik)
+- `sources.md` — Doğrulanmış 9 yetkili analiz raporu ve standart referans listesi (Wikipedia hariç)
+- *(Eklenecek)* `wannacry-attack-navigator.png` — `wannacry-attack-layer.json` dosyasının https://mitre-attack.github.io/attack-navigator/ üzerinde açılıp dışa aktarılmış görseli
 
 ## Teslim Kontrol Listesi
-- [ ] WannaCry teknik özeti ve yayılma/şifreleme mekanizması analizi tamamlandı
-- [ ] MITRE ATT&CK Navigator layer `.json` dosyası eklendi
-- [ ] ATT&CK haritası görseli / tablosu rapora hazır hale getirildi
-- [ ] Tüm kaynaklar ve referanslar listelendi
-- [ ] Gerçek zararlı yazılım veya zararlı ikili dosya bulunmadığı doğrulandı
-- [ ] `m2-malware` branch'inden `main`'e Pull Request açıldı
+- [x] WannaCry teknik özeti ve yayılma/şifreleme mekanizması analizi tamamlandı (`m2-wannacry-report.md`)
+- [x] MITRE ATT&CK Navigator layer `.json` dosyası eklendi (`wannacry-attack-layer.json` — 10 teknik)
+- [ ] ATT&CK Navigator görseli (`wannacry-attack-navigator.png`) web arayüzünden dışa aktarılarak eklendi
+- [x] Tüm kaynaklar ve referanslar listelendi (`sources.md` — 9 doğrulanmış kaynak)
+- [x] Gerçek zararlı yazılım veya zararlı ikili dosya bulunmadığı doğrulandı
+- [ ] `m2-malware` branch'inden `main`'e Pull Request açıldı (6 Aralık kontrol noktası öncesi)
