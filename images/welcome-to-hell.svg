@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="875" viewBox="0 0 1200 875" role="img" aria-labelledby="title"><title id="title">Sensor 01 - Welcome to Hell</title><defs><linearGradient id="r" x2="0" y2="1"><stop stop-color="#420911"/><stop offset="0.5" stop-color="#680b18"/><stop offset="1" stop-color="#37080f"/></linearGradient></defs><rect width="1200" height="875" fill="url(#r)"/><rect x="13" y="13" width="1174" height="849" rx="3" fill="none" stroke="#bc424b" stroke-width="2"/><g font-family="Consolas, 'Liberation Mono', monospace" font-weight="bold"><text x="600" y="42" font-size="22" fill="#ff9595" text-anchor="middle" xml:space="preserve">+----[ SENSOR 01 ]-----------------------------[ REC ]----+</text>
+<text x="600" y="90" font-size="26" fill="#ff625c" text-anchor="middle" xml:space="preserve">\\____                           ____//</text>
+<text x="600" y="109" font-size="26" fill="#ff625c" text-anchor="middle" xml:space="preserve">'\\####==.__               __.==####//'</text>
+<text x="600" y="128" font-size="26" fill="#ff625c" text-anchor="middle" xml:space="preserve">'==######==.___________.==######=='</text>
+<text x="600" y="147" font-size="26" fill="#ffb6a3" text-anchor="middle" xml:space="preserve">_.-''    '==###'           '###=='    ''-._</text>
+<text x="600" y="166" font-size="26" fill="#ffb6a3" text-anchor="middle" xml:space="preserve">_.-'              .-=========-.              '-._</text>
+<text x="600" y="185" font-size="26" fill="#ffb6a3" text-anchor="middle" xml:space="preserve">/                 /::###| |###::\                 \</text>
+<text x="600" y="204" font-size="26" fill="#ffb6a3" text-anchor="middle" xml:space="preserve">&lt;                 |::####| |####::|                 &gt;</text>
+<text x="600" y="223" font-size="26" fill="#ffb6a3" text-anchor="middle" xml:space="preserve">\__               \::###| |###::/               __/</text>
+<text x="600" y="242" font-size="26" fill="#ffb6a3" text-anchor="middle" xml:space="preserve">'---..___         '-=========-'         ___..---'</text>
+<text x="600" y="261" font-size="26" fill="#ffb6a3" text-anchor="middle" xml:space="preserve">''----...._______________....----''</text>
+<text x="600" y="307" font-size="19" fill="#ff8d83" text-anchor="middle" xml:space="preserve">[ TARGET LOCKED ]</text>
+<text x="600" y="374" font-size="35" fill="#fff0d8" text-anchor="middle" xml:space="preserve">#   #  #####  #       ####   ###   #   #  #####</text>
+<text x="600" y="396" font-size="35" fill="#ffdfc1" text-anchor="middle" xml:space="preserve">#   #  #      #      #      #   #  ## ##  #    </text>
+<text x="600" y="418" font-size="35" fill="#ffc09a" text-anchor="middle" xml:space="preserve"># # #  ####   #      #      #   #  # # #  #### </text>
+<text x="600" y="440" font-size="35" fill="#ff9b81" text-anchor="middle" xml:space="preserve">## ##  #      #      #      #   #  #   #  #    </text>
+<text x="600" y="462" font-size="35" fill="#ff786e" text-anchor="middle" xml:space="preserve">#   #  #####  #####   ####   ###   #   #  #####</text>
+<text x="600" y="520" font-size="35" fill="#fff0d8" text-anchor="middle" xml:space="preserve">#####   ### </text>
+<text x="600" y="542" font-size="35" fill="#ffdfc1" text-anchor="middle" xml:space="preserve">  #    #   #</text>
+<text x="600" y="564" font-size="35" fill="#ffc09a" text-anchor="middle" xml:space="preserve">  #    #   #</text>
+<text x="600" y="586" font-size="35" fill="#ff9b81" text-anchor="middle" xml:space="preserve">  #    #   #</text>
+<text x="600" y="608" font-size="35" fill="#ff786e" text-anchor="middle" xml:space="preserve">  #     ### </text>
+<text x="600" y="665" font-size="35" fill="#fff0d8" text-anchor="middle" xml:space="preserve">#   #  #####  #      #    </text>
+<text x="600" y="687" font-size="35" fill="#ffdfc1" text-anchor="middle" xml:space="preserve">#   #  #      #      #    </text>
+<text x="600" y="709" font-size="35" fill="#ffc09a" text-anchor="middle" xml:space="preserve">#####  ####   #      #    </text>
+<text x="600" y="731" font-size="35" fill="#ff9b81" text-anchor="middle" xml:space="preserve">#   #  #      #      #    </text>
+<text x="600" y="753" font-size="35" fill="#ff786e" text-anchor="middle" xml:space="preserve">#   #  #####  #####  #####</text>
+<text x="600" y="814" font-size="22" fill="#ff837e" text-anchor="middle" xml:space="preserve">o------.       .----[ 0xDEAD ]----.       .------o</text>
+<text x="600" y="838" font-size="21" fill="#ff837e" text-anchor="middle" xml:space="preserve">'-------[ 0xBEEF ]-------'</text></g></svg>
