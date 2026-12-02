@@ -1,0 +1,8 @@
+imagedata           .. file: MIPSEL-BE MIPS-III ECOFF executable stripped - version 0.0
+b1,rgb,lsb,xy       .. text: "#Abandon all hope, ye who enter herem"
+b2,r,lsb,xy         .. file: SoftQuad DESC or font file binary
+b2,r,msb,xy         .. file: VISX image file
+b2,g,lsb,xy         .. text: ["U" repeated 230 times]
+b2,b,lsb,xy         .. text: "QSUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUV"
+b3,b,msb,xy         .. text: "$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$"
+b4,r,lsb,xy         .. text: "\"\"\"\"\"3#2\"#23\"322\"#23\"#23###3\"#33\"##2\"2\"3\"3\"3#2\"2\"#\"3\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#"

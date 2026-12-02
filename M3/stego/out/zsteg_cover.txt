@@ -1,0 +1,14 @@
+imagedata           .. file: MIPSEL-BE MIPS-III ECOFF executable stripped - version 0.0
+chunk:2:eXIf        .. file: TIFF image data, big-endian, direntries=1
+b1,b,msb,xy         .. file: RDI Acoustic Doppler Current Profiler (ADCP)
+b1,rgba,lsb,xy      .. text: "www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}www}"
+b2,b,lsb,xy         .. text: "UVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUVUV"
+b2,rgb,lsb,xy       .. file: OpenPGP Secret Key
+b2,bgr,msb,xy       .. file: OpenPGP Public Key
+b2,rgba,lsb,xy      .. file: PGP Secret Sub-key -
+b3,b,msb,xy         .. text: "$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$IR$"
+b3,abgr,msb,xy      .. text: "'uR'uR'uR'u"
+b4,r,lsb,xy         .. text: "\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#\"\"\"#"
+b4,rgb,msb,xy       .. file: OpenPGP Secret Key
+b4,bgr,msb,xy       .. file: OpenPGP Public Key
+b4,rgba,msb,xy      .. file: OpenPGP Secret Key

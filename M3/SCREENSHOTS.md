@@ -1,7 +1,7 @@
 # M3 Ekran Görüntüsü Listesi
 
 Kural: `M3_<bölüm>_<sıra>_<kısa_konu>.png`. Bölüm kodları: `RE` (tersine mühendislik), `ST` (stego), `OS` (OSINT).
-Dosya ilgili alt klasöre konur (`M3/re/`, `M3/stego/`, `M3/osint/`). Çekince kutuyu işaretle.
+Plane görselleri ekran görüntüsü değil, `out/` içindeki orijinal PNG'lerin kopyasıdır. Dosya ilgili alt klasöre konur (`M3/re/`, `M3/stego/`, `M3/osint/`). Çekince kutuyu işaretle.
 
 ## Tersine mühendislik (M3/re/)
 
@@ -13,11 +13,12 @@ Dosya ilgili alt klasöre konur (`M3/re/`, `M3/stego/`, `M3/osint/`). Çekince k
 
 ## Steganografi (M3/stego/)
 
-- [ ] `M3_ST_01_embed_extract.png`: embed ve extract terminali (1.3)
-- [ ] `M3_ST_02_zsteg.png`: zsteg çıktısı (1.3)
-- [ ] `M3_ST_03_plane_cover.png`: kapak resminin LSB düzlemi (1.3)
-- [ ] `M3_ST_04_plane_stego.png`: stego resminin LSB düzlemi (1.3)
-- [ ] `M3_ST_05_plane_zoom.png`: mesaj bölgesinin büyütülmüş kesiti (1.3)
+- [x] `M3_ST_01_embed_extract.png`: embed ve extract terminali (1.3)
+- [x] `M3_ST_02_zsteg.png`: zsteg çıktısı (1.3)
+- [x] `M3_ST_02b_zsteg_hex.png`: b1,rgb,lsb,xy kanalının ilk 64 baytı, hex (1.3)
+- [x] `M3_ST_03_plane_cover.png`: kapak resminin LSB düzlemi (1.3)
+- [x] `M3_ST_04_plane_stego.png`: stego resminin LSB düzlemi (1.3)
+- [x] `M3_ST_05_plane_zoom.png`: mesaj bölgesinin büyütülmüş kesiti (1.3)
 
 ## OSINT (M3/osint/)
 

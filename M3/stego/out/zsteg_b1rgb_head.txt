@@ -1,0 +1,4 @@
+00000000: 0000 0023 4162 616e 646f 6e20 616c 6c20  ...#Abandon all 
+00000010: 686f 7065 2c20 7965 2077 686f 2065 6e74  hope, ye who ent
+00000020: 6572 2068 6572 656d b6de 6db6 de6d b6de  er herem..m..m..
+00000030: 6db6 de6d b6de 6db6 de6d b6de 6db6 de6d  m..m..m..m..m..m

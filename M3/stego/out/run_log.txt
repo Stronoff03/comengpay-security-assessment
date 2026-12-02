@@ -1,0 +1,51 @@
+
+[2026-12-02 15:29:08 +03] $ environment
+Darwin arm64
+Python 3.9.6
+Pillow 11.3.0 | numpy 2.0.2
+zsteg 
+
+[2026-12-02 15:29:08 +03] $ shasum -a 256 M3/stego/cover_sensor01.png starter/stego.py
+28432fd6c1bfc399af200e87931ded802be402b43a489fd40ae0e1cabce5ffc3  M3/stego/cover_sensor01.png
+7182cc3cea132839136952f04e11f646f4bb5ad0e4b6602e41537fd9647f56a9  starter/stego.py
+
+[2026-12-02 15:29:08 +03] $ file M3/stego/cover_sensor01.png
+M3/stego/cover_sensor01.png: PNG image data, 1200 x 875, 8-bit/color RGBA, non-interlaced
+
+[2026-12-02 15:29:08 +03] $ .venv/bin/python -I starter/stego.py embed M3/stego/cover_sensor01.png Abandon all hope, ye who enter here M3/stego/out/stego.png
+
+[2026-12-02 15:29:08 +03] $ file M3/stego/out/stego.png
+M3/stego/out/stego.png: PNG image data, 1200 x 875, 8-bit/color RGB, non-interlaced
+
+[2026-12-02 15:29:08 +03] $ .venv/bin/python -I starter/stego.py extract M3/stego/out/stego.png
+Abandon all hope, ye who enter here
+RESULT: extracted message matches
+
+[2026-12-02 15:29:08 +03] $ .venv/bin/python -I starter/stego.py plane M3/stego/cover_sensor01.png M3/stego/out/plane_cover.png
+
+[2026-12-02 15:29:09 +03] $ .venv/bin/python -I starter/stego.py plane M3/stego/out/stego.png M3/stego/out/plane_stego.png
+
+[2026-12-02 15:29:09 +03] $ zoom: top-left corner of both LSB planes (312 message bits = 104 pixels)
+saved M3/stego/out/plane_zoom.png: first 104 pixels of row 0 carry the length prefix + message
+
+[2026-12-02 15:29:09 +03] $ .venv/bin/zsteg M3/stego/out/stego.png > zsteg_stego.txt
+b1,rgb,lsb,xy       .. text: "#Abandon all hope, ye who enter herem"
+
+[2026-12-02 15:29:09 +03] $ .venv/bin/zsteg M3/stego/cover_sensor01.png > zsteg_cover.txt   (control)
+(b1,rgb,lsb,xy line not found)
+
+[2026-12-02 15:29:09 +03] $ .venv/bin/zsteg -E b1,rgb,lsb,xy M3/stego/out/stego.png | head -c 64 | xxd
+00000000: 0000 0023 4162 616e 646f 6e20 616c 6c20  ...#Abandon all 
+00000010: 686f 7065 2c20 7965 2077 686f 2065 6e74  hope, ye who ent
+00000020: 6572 2068 6572 656d b6de 6db6 de6d b6de  er herem..m..m..
+00000030: 6db6 de6d b6de 6db6 de6d b6de 6db6 de6d  m..m..m..m..m..m
+
+[2026-12-02 15:29:11 +03] $ hashes
+28432fd6c1bfc399af200e87931ded802be402b43a489fd40ae0e1cabce5ffc3  M3/stego/cover_sensor01.png
+5af1d1e004493b98f42fc56b68a1eb282e2299ead75a2c871a90321546b5a93d  M3/stego/out/stego.png
+d5aad060fac545b40130cac05e4152f4913081494ac514ccf27db1340aa9d5f7  M3/stego/out/plane_cover.png
+f445f2a58930c5b93a8f3415348f50f4e809875c3dec0f46590f8c977b39d0b6  M3/stego/out/plane_stego.png
+4ddb7112c5843003d58bf579473917ae6e4e7e48b384fdc922680e4f41fd3122  M3/stego/out/plane_zoom.png
+549f917ae7cfe4d639af2339661ac8a29bdbce1260e1e3d17aef66ca1e7cc2e3  M3/stego/out/zsteg_stego.txt
+89b3b818268e60b74f867857be16732eff57dbdd608c4db49b0de160bfbc6f53  M3/stego/out/zsteg_cover.txt
+e9f1a1cd0454abbb50dfc441776cb7070d0bd7aeab763a9c1add217d73da7c81  M3/stego/out/zsteg_b1rgb_head.txt
