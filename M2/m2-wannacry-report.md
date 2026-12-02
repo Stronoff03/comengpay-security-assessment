@@ -18,6 +18,10 @@ Its end-to-end execution chain progressed through five distinct stages:
 4. **Discovery, Service Termination, and Hybrid Encryption:** The ransomware enumerated local drives and accessible network shares for **176+ targeted file extensions** (office documents, PDFs, databases, archives, source code, and cryptographic keys) [1][3]. Before encrypting, it executed `taskkill` commands to stop database and mail services—such as Microsoft SQL Server, MySQL, and Microsoft Exchange—releasing file locks on business-critical data stores [1][5]. Each file was then encrypted with a unique **AES-128-CBC** key wrapped by an embedded **RSA-2048** public key and renamed with the `.WNCRY` extension [1][5].
 5. **Recovery Inhibition and Extortion:** To block restoration without payment, WannaCry deleted Windows Volume Shadow Copies, wiped backup catalogs, and disabled startup recovery (`vssadmin delete shadows /all /quiet`, `wmic shadowcopy delete`, `wbadmin delete catalog -quiet`, `bcdedit /set {default} recoveryenabled no`) [1][3]. Finally, it displayed a multi-language ransom note demanding USD 300 (doubling to USD 600 after three days) in Bitcoin and routed C2/payment-verification traffic over Tor `.onion` hidden services [1][3].
 
+![Figure 5.1 — WannaCry End-to-End Attack Path and Defensive Breakpoints](wannacry-kill-chain.png)
+
+*Figure 5.1 — End-to-end WannaCry (S0366) attack chain across five stages paired with the corresponding ComEngPay Ltd. defensive breakpoints (Table 5.2).*
+
 ---
 
 ## 5.2 MITRE ATT&CK Mapping
@@ -39,9 +43,9 @@ Table 5.1 maps **10 source-backed WannaCry (S0366) techniques** across six Enter
 | Impact | **T1489** — Service Stop | Terminated database and email services (Microsoft SQL Server, MySQL, Microsoft Exchange) via `taskkill` to release file locks prior to encrypting data stores. | [1], [5] |
 | Impact | **T1490** — Inhibit System Recovery | Deleted Volume Shadow Copies and backup catalogs and disabled Windows boot recovery using `vssadmin`, `wmic`, `wbadmin`, and `bcdedit` commands. | [1], [3] |
 
-![Figure 5.1 — MITRE ATT&CK Navigator Matrix for WannaCry (S0366)](wannacry-attack-navigator.png)
+![Figure 5.2 — MITRE ATT&CK Navigator Matrix for WannaCry (S0366)](wannacry-attack-navigator.png)
 
-*Figure 5.1 — MITRE ATT&CK Enterprise v16 Navigator matrix generated from `M2/wannacry-attack-layer.json`, highlighting the 10 mapped WannaCry (S0366) techniques: **Recon** (blue: Discovery & Defense Evasion), **Spread** (orange: Persistence, Lateral Movement & C2), and **Impact** (red: Direct Ransomware Impact).*
+*Figure 5.2 — MITRE ATT&CK Enterprise v16 Navigator matrix generated from `M2/wannacry-attack-layer.json`, highlighting the 10 mapped WannaCry (S0366) techniques: **Recon** (blue: Discovery & Defense Evasion), **Spread** (orange: Persistence, Lateral Movement & C2), and **Impact** (red: Direct Ransomware Impact).*
 
 ---
 
