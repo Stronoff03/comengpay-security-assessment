@@ -88,4 +88,4 @@ Tüm çıktıların hash'leri: `M3/stego/out/hashes.sha256`. Komutların zaman d
 
 ## 7. Açık sorular / emin olmadıklarım
 
-- `<...>`
+- Yok (2026-12-03).
