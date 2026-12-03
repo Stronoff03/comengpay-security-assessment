@@ -37,7 +37,8 @@ run()  { step "$*"; "$@" 2>&1 | tee -a "$LOG"; }
 step "environment"
 { uname -sm; "$PY" --version
   "$PY" -I -c 'import PIL, numpy; print("Pillow", PIL.__version__, "| numpy", numpy.__version__)'
-  echo "zsteg $(ruby -e 'print Gem::Specification.find_by_name("zsteg").version' 2>/dev/null)"; } 2>&1 | tee -a "$LOG"
+  z="$(readlink "$ZSTEG")"; z="$(ls -d "${z%/bin/zsteg}"/gems/zsteg-* 2>/dev/null | tail -1)"
+  echo "zsteg ${z##*/zsteg-}"; } 2>&1 | tee -a "$LOG"
 
 run shasum -a 256 "$COVER" "$STEGO_PY"
 run file "$COVER"
