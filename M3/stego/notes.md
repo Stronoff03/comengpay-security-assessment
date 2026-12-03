@@ -53,8 +53,23 @@ Tüm çıktıların hash'leri: `M3/stego/out/hashes.sha256`. Komutların zaman d
 
 ## 5. Opsiyonel deney (roadmap 1.5)
 
-- JPEG'e çevirince ne oldu, neden: `<...>`
-- Kapak ile stego arasında değişen bit sayısı ve yorumu: 312 bitin 168'i değişti, 92 piksel etkilendi (bkz. bölüm 2).
+- Script: `M3/stego/jpeg_experiment.py`. Sonuç: `M3/stego/out/jpeg/result.txt`, JPEG dosyaları aynı klasörde (hash'leri result.txt içinde).
+- Stego PNG, Pillow ile 5 farklı JPEG kalitesinde kaydedildi (100, 95, 90, 75, 50), sonra tekrar açılıp mesaj bitleri kontrol edildi:
+
+| JPEG kalitesi | Doğru kalan mesaj biti | Uzunluk alanının okunan değeri | Değişen piksel | Mesaj bulundu mu |
+|---|---|---|---|---|
+| 100 | 160 / 312 | 3.067.833.709 | 905.985 | Hayır |
+| 95 | 147 / 312 | 2.109.166.152 | 956.902 | Hayır |
+| 90 | 142 / 312 | 670.782.133 | 957.618 | Hayır |
+| 75 | 160 / 312 | 1.859.574.710 | 993.389 | Hayır |
+| 50 | 160 / 312 | 4.275.788.653 | 1.028.023 | Hayır |
+
+- Yorum:
+  - Her kalitede bitlerin yaklaşık yarısı doğru. Bu, yazı-tura ile tahmin etmekle aynı. Yani mesajdan hiçbir bilgi kalmıyor.
+  - Uzunluk alanı anlamsız, milyarlarca baytlık bir değer gösteriyor. Bu yüzden `stego.py extract` mesajı okuyamıyor.
+  - Kalite 100'de bile piksellerin %86'sı değişiyor. JPEG kayıplı bir format: renkleri 8×8'lik bloklar halinde yeniden hesaplıyor ve renk bilgisini sıkıştırıyor. Bu işlem son bitleri baştan yazıyor. Görsel olarak resim aynı görünse de LSB'deki veri kayboluyor.
+  - Sonuç: LSB steganografi sadece kayıpsız formatlarda (PNG, BMP) çalışır. Bu, savunma tarafında bir önlem olarak kullanılabilir: dışarı gönderilen resimleri JPEG'e çevirmek ya da yeniden kodlamak bu tür gizli veriyi yok eder (bkz. bölüm 6).
+- Kapak ile stego arasında değişen bitler: 312 bitin 168'i değişti, 92 piksel etkilendi. Değişikliklerin tamamı ilk 312 renk değerinin içinde, resmin geri kalanı bit bit aynı (bkz. bölüm 2).
 
 ## 6. Sonuç ve savunma tarafı
 

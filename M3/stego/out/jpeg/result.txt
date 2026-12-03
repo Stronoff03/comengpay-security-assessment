@@ -1,0 +1,21 @@
+cover  28432fd6c1bfc399af200e87931ded802be402b43a489fd40ae0e1cabce5ffc3  M3/stego/cover_sensor01.png
+stego  5af1d1e004493b98f42fc56b68a1eb282e2299ead75a2c871a90321546b5a93d  M3/stego/out/stego.png
+message: 'Abandon all hope, ye who enter here' (35 chars, payload 39 bytes = 312 bits)
+
+Embedding (cover vs. stego PNG):
+  changed values : 168 of 3150000 (all inside the first 312: True)
+  changed pixels : 92 of 1050000
+  largest change : 1
+
+JPEG re-encoding of the stego image:
+  quality |     bits ok | length field | pixels changed | message found | extract() result
+      100 |  160/312    |   3067833709 |         905985 |         False | length field out of range
+           db28d80ba75e62099237e17a1b6f4c142cfcf3b9006c2b3fd31b8d11e80fd1c6  M3/stego/out/jpeg/stego_q100.jpg
+       95 |  147/312    |   2109166152 |         956902 |         False | length field out of range
+           9fbfc0fe1273ac92b5519ddf12c7fc7e6f133b3eba41159599136fe270da692f  M3/stego/out/jpeg/stego_q95.jpg
+       90 |  142/312    |    670782133 |         957618 |         False | length field out of range
+           34a662cfa6f91d2a0c5ebc3e4ed813ae06b281b36cd5802b2546451eedea26f2  M3/stego/out/jpeg/stego_q90.jpg
+       75 |  160/312    |   1859574710 |         993389 |         False | length field out of range
+           48e8a7cf61c09a2a1fdc6ba9e7aa643d6480dca280a0d59dc3b962fb4789dbdb  M3/stego/out/jpeg/stego_q75.jpg
+       50 |  160/312    |   4275788653 |        1028023 |         False | length field out of range
+           2032a4cc3fa181fdf1ba2c9a193ea56f20fa48f88406f282f3a21b8f0cef23df  M3/stego/out/jpeg/stego_q50.jpg
